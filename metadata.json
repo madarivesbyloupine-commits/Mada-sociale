@@ -1,0 +1,6 @@
+{
+  "name": "MADA SOCIAL",
+  "description": "Plateforme de réseau social et monétisation des créateurs à Madagascar — Connecte Madagascar au monde.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
